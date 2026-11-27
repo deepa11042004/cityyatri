@@ -8,7 +8,7 @@
 
 declare(strict_types=1);
 
-$pageTitle = 'Secure Your 25-Year Inflation-Free Luxury Holiday Asset | Club Yatri';
+$pageTitle = 'Your World. Your Stay. Your Journey. | Club Yatri';
 $pageDescription = 'Experience inflation-free luxury holiday passes with Club Yatri Hotel and Resort Pvt Ltd. 25-Year Flagship holiday asset, 4-color studio access, 200+ partner resorts worldwide.';
 
 require_once __DIR__ . '/includes/config.php';
@@ -48,7 +48,8 @@ include __DIR__ . '/includes/navbar.php';
   <div class="container hero-content">
     <!-- Main Tagline in Golden-Yellow Highlight Box -->
     <div class="hero-tagline-highlight-box">
-      <h2>Secure Your 25-Year Inflation-Free Luxury Holiday Asset</h2>
+      <h2>Your World. Your Stay. Your Journey.</h2>
+      <p class="hero-tagline-sub">Discover Luxury Stays, Exclusive Holiday Packages &amp; Extraordinary Travel Experiences with Club Yatri</p>
     </div>
 
     <!-- Quick Action Buttons -->
@@ -71,11 +72,10 @@ include __DIR__ . '/includes/navbar.php';
 <section class="section" id="homeStats" style="padding-top: 56px; padding-bottom: 56px;">
   <div class="container">
     <div class="home-intro section-title-wrap">
-      <div class="sub-tag">THE ART OF CURATED VACATION OWNERSHIP</div>
-
+      <div class="sub-tag">THE ART OF LUXURY TRAVEL</div>
+      <h2 class="section-title heading-serif">Discover More. Experience Luxury. <span style="color: var(--color-primary);">Travel Beyond Ordinary.</span></h2>
       <p class="section-desc">
-        Lock in 25 years of guaranteed luxury holidays across 200+ premier resorts in India and the world. 
-        Completely shielded from hotel inflation, with 4-color seasonal studio flexibility and inheritable family asset rights with <?php echo e(LEGAL_ENTITY_NAME); ?>.
+        Explore premium hotel bookings, thoughtfully curated holiday packages and exclusive 25-year subscription privileges. Your journey to extraordinary stays and unforgettable travel experiences begins with Club Yatri.
       </p>
     </div>
 
@@ -110,11 +110,17 @@ include __DIR__ . '/includes/navbar.php';
 <section class="section" id="featuredHotelsSection" style="background: var(--color-background-soft);">
   <div class="container">
     <div class="section-title-wrap">
-      <div class="sub-tag">Our Hotel Network</div>
-      <h2 class="section-title heading-serif">Featured <span style="color: var(--color-primary);">Network Hotels</span></h2>
+      <div class="sub-tag">EXPLORE &bull; BOOK &bull; EXPERIENCE</div>
+      <h2 class="section-title heading-serif">Your Next Escape Starts with <span style="color: var(--color-primary); white-space: nowrap;">Club Yatri</span></h2>
       <p class="section-desc">
-        A selection from <?php echo number_format(hotels_total()); ?> hotels and resorts across India and the world.
+        Discover exclusive holiday packages and book exceptional hotels across India and worldwide. From luxurious resort stays to unforgettable holiday experiences, find everything you need for your next getaway &mdash; all under one roof.
       </p>
+      <ul class="escape-chips">
+        <li>Holiday Packages</li>
+        <li>Online Hotel Booking</li>
+        <li>Luxury Stays</li>
+        <li>Domestic &amp; International Travel</li>
+      </ul>
     </div>
 
     <div class="grid-4 hotel-grid">
@@ -138,11 +144,16 @@ include __DIR__ . '/includes/navbar.php';
 <section class="section" id="popularDestinationsSection">
   <div class="container">
     <div class="section-title-wrap">
-      <div class="sub-tag">Destination Guide</div>
-      <h2 class="section-title heading-serif">Popular <span style="color: var(--color-primary);">Destinations</span></h2>
+      <div class="sub-tag">EXPLORE THE WORLD WITH CLUB YATRI</div>
+      <h2 class="section-title heading-serif">Discover Destinations. <span style="color: var(--color-primary); white-space: nowrap;">Create Memories.</span></h2>
       <p class="section-desc">
-        Discover where our network is strongest, from <?php echo number_format(destinations_total()); ?> destinations across India and the world.
+        Explore breathtaking destinations across India and around the world. Discover thoughtfully curated holiday packages, book premium hotels and resorts, and experience unforgettable journeys with Club Yatri.
       </p>
+      <ul class="escape-chips">
+        <li>Holiday Packages</li>
+        <li>Hotel Bookings</li>
+        <li>Domestic &amp; International Getaways</li>
+      </ul>
     </div>
 
     <div class="grid-4 hotel-grid">
@@ -190,10 +201,10 @@ include __DIR__ . '/includes/navbar.php';
 <section class="section" id="itinerariesSection">
   <div class="container">
     <div class="section-title-wrap">
-      <div class="sub-tag">Curated Journeys</div>
-      <h2 class="section-title heading-serif">Handcrafted <span style="color: var(--color-primary);">Itineraries</span></h2>
+      <div class="sub-tag">EXCLUSIVE HOLIDAY EXPERIENCES</div>
+      <h2 class="section-title heading-serif">Dream Holidays, <span style="color: var(--color-primary); white-space: nowrap;">Beautifully Planned.</span></h2>
       <p class="section-desc">
-        Day-by-day holidays across India and the world, planned end to end by your Club Yatri concierge.
+        Explore thoughtfully curated holiday packages across India and worldwide. From relaxing resort escapes to exciting international adventures, discover journeys designed to make every moment memorable with Club Yatri.
       </p>
     </div>
 
@@ -216,10 +227,10 @@ include __DIR__ . '/includes/navbar.php';
 <section class="section" id="flagshipPassSection">
   <div class="container">
     <div class="section-title-wrap">
-      <div class="sub-tag">Flagship Luxury Holiday Asset</div>
-      <h2 class="section-title heading-serif">Center-Stage <span style="color: var(--color-primary);">25-Year Vacation Pass</span></h2>
+      <div class="sub-tag">EXCLUSIVE 25-YEAR HOLIDAY SUBSCRIPTION</div>
+      <h2 class="section-title heading-serif">A Lifetime of Luxury. <span style="color: var(--color-primary); display: block;">25 Years of Extraordinary Holidays.</span></h2>
       <p class="section-desc">
-        The pinnacle of vacation ownership designed by <?php echo e(LEGAL_ENTITY_NAME); ?> to guarantee inflation-free luxury stays for a quarter-century.
+        Discover a new way to experience holidays with Club Yatri. Enjoy long-term holiday subscription benefits, explore premium hotels and resorts, and create unforgettable memories across incredible destinations in India and worldwide.
       </p>
     </div>
 
@@ -227,16 +238,16 @@ include __DIR__ . '/includes/navbar.php';
     <div class="flagship-card-25y">
       <div style="display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 24px;">
         <div style="flex: 1; min-width: 300px;">
-          <div class="flagship-badge-tag">★ FLAGSHIP LUXURY ASSET ★</div>
-          <h3 class="flagship-title">25-Year Pass <span>(Yatri Privilege Crown Asset)</span></h3>
+          <div class="flagship-badge-tag">EXCLUSIVE LUXURY HOLIDAY PRIVILEGE</div>
+          <h3 class="flagship-title">Yatri Privilege Crown <span style="display: block;">25-Year Luxury Holiday Subscription</span></h3>
           <p style="color: var(--color-text-muted); font-size: 1.05rem; line-height: 1.65; margin-bottom: 20px;">
-            A perpetual 25-year inheritable holiday deed ensuring multi-generational luxury vacation security, presidential suite allocations, and unrestricted global exchange privileges.
+            Experience exceptional holidays with Club Yatri. Enjoy premium hotel and resort stays, exclusive holiday benefits and memorable travel experiences across incredible destinations.
           </p>
         </div>
         <div style="text-align: right; background: #FFFFFF; padding: 22px 28px; border-radius: var(--radius-card); border: 1.5px solid var(--color-accent); box-shadow: var(--shadow-sm);">
-          <span style="font-size: 0.8rem; text-transform: uppercase; color: var(--color-primary); font-weight: 700; letter-spacing: 0.08em; display: block;">Annual Allocation</span>
-          <strong style="font-size: 2.2rem; color: var(--color-text); font-family: var(--font-serif-display); display: block;">35+ Nights / Yr</strong>
-          <span style="font-size: 0.85rem; color: #047857; font-weight: 700;">Lifetime Rolling Points Banking</span>
+          <span style="font-size: 0.8rem; text-transform: uppercase; color: var(--color-primary); font-weight: 700; letter-spacing: 0.08em; display: block;">Annual Holiday Allocation</span>
+          <strong style="font-size: clamp(1.45rem, 6.4vw, 2.2rem); white-space: nowrap; color: var(--color-text); font-family: var(--font-serif-display); display: block;">6 Nights / 7 Days</strong>
+          <span style="font-size: 0.85rem; color: #047857; font-weight: 700;">Every Year</span>
         </div>
       </div>
 
@@ -383,10 +394,10 @@ include __DIR__ . '/includes/navbar.php';
 <section class="section" id="roomCategoriesSection" style="background: var(--color-background-soft);">
   <div class="container">
     <div class="section-title-wrap">
-      <div class="sub-tag">Luxury Accommodation Suites</div>
-      <h2 class="section-title heading-serif">Six Signature <span style="color: var(--color-primary);">Room Categories</span></h2>
+      <div class="sub-tag">UNIQUE STAYS. UNFORGETTABLE EXPERIENCES.</div>
+      <h2 class="section-title heading-serif">Discover Stays <span style="color: var(--color-primary); white-space: nowrap;">Beyond the Ordinary.</span></h2>
       <p class="section-desc">
-        Calibrated for private indulgence, from romantic couples' suites to opulent presidential pool villas.
+        From elegant deluxe rooms and luxurious suites to charming tree houses, scenic houseboats and adventurous luxury tents, explore extraordinary stays crafted for every travel style with Club Yatri.
       </p>
     </div>
 
