@@ -22,7 +22,7 @@ include __DIR__ . '/includes/breadcrumbs.php';
   <div class="container" style="max-width: 900px;">
     <div class="sub-tag">Reservation Protocols</div>
     <h1 class="heading-serif" style="font-size: 2.6rem; margin-bottom: 16px;">Reservation & Booking Policy</h1>
-    <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 36px;">Club Yatri Hotel and Resort Pvt Ltd • Hospitality Standards</p>
+    <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 36px;">Club Yatri Hotel and Resort Private Limited • Hospitality Standards</p>
 
     <div class="card-luxury" style="padding: 40px; line-height: 1.8; color: var(--text-secondary); font-size: 0.98rem;">
       <h3 style="color: var(--color-text); margin-bottom: 12px;">1. Advance Reservation Windows</h3>

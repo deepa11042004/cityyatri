@@ -6,7 +6,7 @@
 declare(strict_types=1);
 
 $pageTitle = 'Terms and Conditions';
-$pageDescription = 'Website usage and subscription terms for Club Yatri Hotel and Resort Pvt Ltd.';
+$pageDescription = 'Website usage and subscription terms for Club Yatri Hotel and Resort Private Limited.';
 
 require_once __DIR__ . '/includes/config.php';
 require_once __DIR__ . '/includes/helpers.php';

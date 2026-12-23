@@ -61,13 +61,15 @@ if (($_SERVER['REQUEST_METHOD'] ?? '') === 'POST') {
                 $phone = admin_str('contact_phone', 30);
                 $email = admin_str('contact_email', 190);
                 $support = admin_str('contact_support_email', 190);
+                $reservation = admin_str('contact_reservation_email', 190);
                 if ($phone === '' || !$validPhone($phone)) { $errors[] = 'Enter a valid contact phone number.'; }
                 if (!$validPhone(admin_str('contact_phone_alt', 30)) || !$validPhone(admin_str('contact_whatsapp', 30))) { $errors[] = 'Phone numbers may only contain digits, spaces, + ( ) - and dots.'; }
                 if (!filter_var($email, FILTER_VALIDATE_EMAIL)) { $errors[] = 'Enter a valid contact email address.'; }
                 if ($support !== '' && !filter_var($support, FILTER_VALIDATE_EMAIL)) { $errors[] = 'Enter a valid support email address, or leave it empty.'; }
+                if ($reservation !== '' && !filter_var($reservation, FILTER_VALIDATE_EMAIL)) { $errors[] = 'Enter a valid reservation email address, or leave it empty.'; }
                 if (!$validUrl(admin_str('contact_map_url', 1000))) { $errors[] = 'The Google Maps link must start with http:// or https://'; }
                 $save = ['contact_phone' => $phone, 'contact_phone_alt' => admin_str('contact_phone_alt', 30), 'contact_whatsapp' => admin_str('contact_whatsapp', 30),
-                    'contact_email' => $email, 'contact_support_email' => $support, 'contact_address' => admin_str('contact_address', 500), 'contact_map_url' => admin_str('contact_map_url', 1000)];
+                    'contact_email' => $email, 'contact_support_email' => $support, 'contact_reservation_email' => $reservation, 'contact_support_hours' => admin_str('contact_support_hours', 300), 'contact_address' => admin_str('contact_address', 500), 'contact_map_url' => admin_str('contact_map_url', 1000)];
                 $done = 'Contact details saved.';
                 break;
 
@@ -205,12 +207,14 @@ admin_header('Settings', 'settings', [['Settings', null]], 'Website details, con
 
 <?php elseif ($tab === 'contact'): ?>
   <div class="cy-card mb-3"><div class="cy-card-head"><h2>Contact details</h2><span class="text-muted small">Shown in the header, footer and Contact page</span></div><div class="cy-card-body"><div class="row g-3">
-    <div class="col-md-6"><label class="form-label fw-bold" for="contact_phone">Contact phone *</label><input class="form-control" id="contact_phone" name="contact_phone" maxlength="30" value="<?php echo $f('contact_phone', '1800-209-9287'); ?>"></div>
+    <div class="col-md-6"><label class="form-label fw-bold" for="contact_phone">Contact phone *</label><input class="form-control" id="contact_phone" name="contact_phone" maxlength="30" value="<?php echo $f('contact_phone', '+91 11 6931 1671'); ?>"></div>
     <div class="col-md-6"><label class="form-label fw-bold" for="contact_phone_alt">Alternate phone</label><input class="form-control" id="contact_phone_alt" name="contact_phone_alt" maxlength="30" value="<?php echo $f('contact_phone_alt'); ?>"></div>
     <div class="col-md-6"><label class="form-label fw-bold" for="contact_whatsapp">WhatsApp number</label><input class="form-control" id="contact_whatsapp" name="contact_whatsapp" maxlength="30" value="<?php echo $f('contact_whatsapp', '+91 98765 43210'); ?>"></div>
-    <div class="col-md-6"><label class="form-label fw-bold" for="contact_email">Email *</label><input class="form-control" type="email" id="contact_email" name="contact_email" maxlength="190" value="<?php echo $f('contact_email', 'concierge@clubyatri.com'); ?>"></div>
-    <div class="col-md-6"><label class="form-label fw-bold" for="contact_support_email">Support email</label><input class="form-control" type="email" id="contact_support_email" name="contact_support_email" maxlength="190" value="<?php echo $f('contact_support_email', 'support@clubyatri.com'); ?>"></div>
-    <div class="col-12"><label class="form-label fw-bold" for="contact_address">Address</label><textarea class="form-control" id="contact_address" name="contact_address" rows="2" maxlength="500"><?php echo $f('contact_address', 'Level 14, The Imperial Tower, Bandra Kurla Complex (BKC), Mumbai - 400051, Maharashtra, India'); ?></textarea></div>
+    <div class="col-md-6"><label class="form-label fw-bold" for="contact_email">General &amp; verification email *</label><input class="form-control" type="email" id="contact_email" name="contact_email" maxlength="190" value="<?php echo $f('contact_email', 'info@clubyatri.com'); ?>"></div>
+    <div class="col-md-6"><label class="form-label fw-bold" for="contact_support_email">Support &amp; escalations email</label><input class="form-control" type="email" id="contact_support_email" name="contact_support_email" maxlength="190" value="<?php echo $f('contact_support_email', 'customercare@clubyatri.com'); ?>"></div>
+    <div class="col-md-6"><label class="form-label fw-bold" for="contact_reservation_email">Bookings &amp; rescheduling email</label><input class="form-control" type="email" id="contact_reservation_email" name="contact_reservation_email" maxlength="190" value="<?php echo $f('contact_reservation_email', 'reservation@clubyatri.com'); ?>"></div>
+    <div class="col-md-6"><label class="form-label fw-bold" for="contact_support_hours">Support hours</label><input class="form-control" id="contact_support_hours" name="contact_support_hours" maxlength="300" value="<?php echo $f('contact_support_hours', 'Monday to Friday, 10:30 AM – 5:30 PM (Closed on weekends & public holidays)'); ?>"></div>
+    <div class="col-12"><label class="form-label fw-bold" for="contact_address">Address</label><textarea class="form-control" id="contact_address" name="contact_address" rows="2" maxlength="500"><?php echo $f('contact_address', 'D-27, Second Floor, RDC, Raj Nagar, Ghaziabad, Uttar Pradesh'); ?></textarea></div>
     <div class="col-12"><label class="form-label fw-bold" for="contact_map_url">Google Maps link</label><input class="form-control" id="contact_map_url" name="contact_map_url" maxlength="1000" value="<?php echo $f('contact_map_url'); ?>" placeholder="https://maps.google.com/…"><div class="form-text">Adds a "View on Google Maps" link on the Contact page.</div></div>
   </div></div></div>
 

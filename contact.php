@@ -6,7 +6,7 @@
 declare(strict_types=1);
 
 $pageTitle = 'Contact Concierge & Corporate Offices';
-$pageDescription = 'Connect with Club Yatri 24/7 Lifestyle Concierge desk. Call toll-free, schedule an executive consultation, or visit our regional offices.';
+$pageDescription = 'Contact the Club Yatri helpdesk by phone or email for bookings, rescheduling, verification and support, or visit our office in Ghaziabad.';
 
 require_once __DIR__ . '/includes/config.php';
 require_once __DIR__ . '/includes/helpers.php';
@@ -22,7 +22,7 @@ include __DIR__ . '/includes/breadcrumbs.php';
 <section class="section about-hero" style="padding-top: 60px; padding-bottom: 40px; text-align: center;">
   <?php include __DIR__ . '/includes/leaves.php'; ?>
   <div class="container" style="position: relative; z-index: 1;">
-    <div class="sub-tag">24/7 VIP Hospitality Services</div>
+    <div class="sub-tag">HELPDESK &amp; SUPPORT</div>
     <h1 class="heading-serif" style="font-size: clamp(2.2rem, 4vw, 3.6rem); margin-bottom: 16px;">
       Connect with Your <span class="gold-text">Lifestyle Concierge</span>
     </h1>
@@ -42,7 +42,7 @@ include __DIR__ . '/includes/breadcrumbs.php';
       Planning a first holiday, choosing the right pass, or need help with a booking that is already confirmed? A dedicated member of the Club Yatri concierge team will listen, guide you and follow through until everything is sorted.
     </p>
     <p style="color: var(--text-secondary); font-size: 1.08rem; line-height: 1.75;">
-      Call our toll-free line, or send us a message using the form below, and we will get back to you as soon as we can.
+      Call our helpdesk, email us, or send a message using the form below, and we will get back to you as soon as we can.
     </p>
   </div>
 </section>
@@ -59,13 +59,13 @@ include __DIR__ . '/includes/breadcrumbs.php';
               📞
             </div>
             <div>
-              <h3 style="font-size: 1.2rem; color: var(--color-text);">Direct Concierge Hotlines</h3>
-              <div style="color: var(--gold-light); font-weight: 700;"><?php echo e(CONTACT_PHONE_TOLL_FREE); ?> (Toll-Free India)</div>
+              <h3 style="font-size: 1.2rem; color: var(--color-text);">Helpdesk</h3>
+              <div style="color: var(--gold-light); font-weight: 700;"><?php echo e(CONTACT_PHONE_TOLL_FREE); ?></div>
               <?php if (CONTACT_PHONE_ALT !== ''): ?><div style="color: var(--gold-light); font-weight: 700;"><?php echo e(CONTACT_PHONE_ALT); ?></div><?php endif; ?>
             </div>
           </div>
           <p style="font-size: 0.9rem; color: var(--text-secondary); line-height: 1.6;">
-            Operating 24 hours a day, 7 days a week for active members and prospective voyagers.
+            Support Hours: <?php echo e(CONTACT_SUPPORT_HOURS); ?>.
           </p>
         </div>
 
@@ -75,12 +75,16 @@ include __DIR__ . '/includes/breadcrumbs.php';
               ✉️
             </div>
             <div>
-              <h3 style="font-size: 1.2rem; color: var(--color-text);">Confidential Electronic Correspondence</h3>
-              <div style="color: var(--gold-light); font-weight: 700;"><?php echo e(CONTACT_EMAIL); ?></div>
+              <h3 style="font-size: 1.2rem; color: var(--color-text);">Email Us</h3>
+              <div style="color: var(--text-secondary); font-size: 0.9rem; line-height: 1.7;">
+                <div><strong>General &amp; Verification:</strong> <a href="mailto:<?php echo e(CONTACT_EMAIL); ?>" style="color: var(--gold-light); font-weight: 700;"><?php echo e(CONTACT_EMAIL); ?></a></div>
+                <div><strong>Bookings &amp; Rescheduling:</strong> <a href="mailto:<?php echo e(CONTACT_RESERVATION_EMAIL); ?>" style="color: var(--gold-light); font-weight: 700;"><?php echo e(CONTACT_RESERVATION_EMAIL); ?></a></div>
+                <div><strong>Support &amp; Escalations:</strong> <a href="mailto:<?php echo e(CONTACT_SUPPORT_EMAIL); ?>" style="color: var(--gold-light); font-weight: 700;"><?php echo e(CONTACT_SUPPORT_EMAIL); ?></a></div>
+              </div>
             </div>
           </div>
           <p style="font-size: 0.9rem; color: var(--text-secondary); line-height: 1.6;">
-            Guaranteed response time within 60 minutes during standard business hours.
+            We reply during our support hours (see above).
           </p>
         </div>
 
@@ -90,14 +94,11 @@ include __DIR__ . '/includes/breadcrumbs.php';
               🏛️
             </div>
             <div>
-              <h3 style="font-size: 1.2rem; color: var(--color-text);">Executive Corporate Offices</h3>
+              <h3 style="font-size: 1.2rem; color: var(--color-text);">Office</h3>
               <div style="color: var(--text-primary); font-size: 0.95rem;"><?php echo e(CONTACT_ADDRESS); ?></div>
               <?php if (preg_match('~^https?://~i', CONTACT_MAP_URL)): ?><a href="<?php echo e(CONTACT_MAP_URL); ?>" target="_blank" rel="noopener" style="font-size: 0.9rem; font-weight: 600;">View on Google Maps &rarr;</a><?php endif; ?>
             </div>
           </div>
-          <p style="font-size: 0.9rem; color: var(--text-secondary); line-height: 1.6;">
-            Regional Member Lounges: New Delhi (Connaught Place), Bengaluru (UB City), Dubai (DIFC Gate Precinct).
-          </p>
         </div>
       </div>
 

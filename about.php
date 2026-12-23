@@ -6,7 +6,7 @@
 declare(strict_types=1);
 
 $pageTitle = 'About Us & Brand Heritage';
-$pageDescription = 'Learn about Club Yatri Hotel and Resort Pvt Ltd, our hospitality ethos, 25-year holiday ownership standards, and our institutional integrity.';
+$pageDescription = 'Learn about Club Yatri Hotel and Resort Private Limited, our hospitality ethos, 25-year holiday ownership standards, and our institutional integrity.';
 
 require_once __DIR__ . '/includes/config.php';
 require_once __DIR__ . '/includes/helpers.php';

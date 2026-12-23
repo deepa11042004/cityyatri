@@ -6,7 +6,7 @@
 declare(strict_types=1);
 
 $pageTitle = 'Privacy Policy';
-$pageDescription = 'Privacy and data protection commitment by Club Yatri Hotel and Resort Pvt Ltd.';
+$pageDescription = 'Privacy and data protection commitment by Club Yatri Hotel and Resort Private Limited.';
 
 require_once __DIR__ . '/includes/config.php';
 require_once __DIR__ . '/includes/helpers.php';

@@ -9,7 +9,7 @@ require_once __DIR__ . '/includes/config.php';
 require_once __DIR__ . '/includes/helpers.php';
 
 $pageTitle = 'Schedule a Priority VIP Callback';
-$pageDescription = 'Request a direct telephone consultation with a Senior Hospitality Director from Club Yatri Hotel and Resort Pvt Ltd.';
+$pageDescription = 'Request a direct telephone consultation with a Senior Hospitality Director from Club Yatri Hotel and Resort Private Limited.';
 
 $breadcrumbTitle = 'VIP Callback Request';
 $parentTitle = 'Contact';
@@ -77,7 +77,7 @@ include __DIR__ . '/includes/breadcrumbs.php';
       </form>
 
       <div style="margin-top: 24px; text-align: center; font-size: 0.85rem; color: var(--text-muted);">
-        Prefer immediate assistance? Call our toll-free concierge directly at 
+        Prefer immediate assistance? Call our helpdesk directly at 
         <a href="tel:<?php echo e(CONTACT_PHONE_TEL); ?>" style="color: var(--gold-light); font-weight: 700;"><?php echo e(CONTACT_PHONE_TOLL_FREE); ?></a>
       </div>
     </div>

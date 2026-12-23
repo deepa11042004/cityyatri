@@ -22,7 +22,10 @@ global $socialLinks;
             The hallmark of luxury vacation ownership in India. Delivering 25 years of guaranteed luxury holidays, bespoke lifestyle concierge, and global exchange privileges with <?php echo e(LEGAL_ENTITY_NAME); ?>.
           </p>
           <div style="color: var(--color-ink); font-weight: 700; font-size: 0.92rem; margin-bottom: 8px;">
-            Toll-Free Concierge: <a href="tel:<?php echo e(CONTACT_PHONE_TEL); ?>" style="color: var(--color-primary-dark);"><?php echo e(CONTACT_PHONE_TOLL_FREE); ?></a>
+            Helpdesk: <a href="tel:<?php echo e(CONTACT_PHONE_TEL); ?>" style="color: var(--color-primary-dark);"><?php echo e(CONTACT_PHONE_TOLL_FREE); ?></a>
+          </div>
+          <div style="color: var(--color-ink-soft); font-size: 0.82rem; line-height: 1.5; margin-bottom: 8px;">
+            Support Hours: <?php echo e(CONTACT_SUPPORT_HOURS); ?>
           </div>
           <div style="color: var(--color-ink-soft); font-size: 0.82rem; line-height: 1.5;">
             Corporate Office: <?php echo e(CONTACT_ADDRESS); ?>

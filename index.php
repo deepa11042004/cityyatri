@@ -3,13 +3,13 @@
  * Club Yatri - Flagship Homepage
  * Light Hospitality Theme: Rich Red (#EA2224) & Golden Yellow (#ffb300)
  * Model: Strictly Subscription-Based (Holiday Asset & Passes)
- * Legal Entity: Club Yatri Hotel and Resort Pvt Ltd
+ * Legal Entity: Club Yatri Hotel and Resort Private Limited
  */
 
 declare(strict_types=1);
 
 $pageTitle = 'Your World. Your Stay. Your Journey. | Club Yatri';
-$pageDescription = 'Experience inflation-free luxury holiday passes with Club Yatri Hotel and Resort Pvt Ltd. 25-Year Flagship holiday asset, 4-color studio access, 200+ partner resorts worldwide.';
+$pageDescription = 'Experience inflation-free luxury holiday passes with Club Yatri Hotel and Resort Private Limited. 25-Year Flagship holiday asset, 4-color studio access, 200+ partner resorts worldwide.';
 
 require_once __DIR__ . '/includes/config.php';
 require_once __DIR__ . '/includes/helpers.php';

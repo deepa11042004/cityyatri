@@ -122,7 +122,7 @@ if (content_has_rows('passes')) {
 
                     <div class="pass-back-bottom">
                       <div class="pass-back-code">CY-<?php echo (int)$p['years']; ?>Y-<?php echo strtoupper(substr(md5($p['plan']), 0, 8)); ?></div>
-                      <div class="pass-back-hotline">24/7 Concierge: 1800-209-9287 • www.clubyatri.com</div>
+                      <div class="pass-back-hotline">Helpdesk: <?php echo e(CONTACT_PHONE_TOLL_FREE); ?> • www.clubyatri.com</div>
                     </div>
                   </div>
                   <div class="pass-card-glare"></div>
